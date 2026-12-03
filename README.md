@@ -7,7 +7,7 @@ I am a beginner cybersecurity student currently focused on the basics to build a
 ### 🛡️ Cybersecurity and Labs 
 -  **First Laptop Environment:** Dual Boot Pop!_OS and Windows 11 - Pop!_OS has a Kali VM, which is used to access the HTB servers via VPN, mostly, for doing labs or going through the academy while taking notes. 
 -  **Second, REVIVED, Laptop:** Dual Boot Windows 11, Kali Linux (Malware analysis - only static right now and learning the ropes).
--  **Network, Web & Traffic Analysis:** Nmap, Wireshark, Burp Suite 
+-  **Network, Web & Traffic Analysis:** Nmap, Wireshark 
 - 🟩 **[Hack The Box](https://profile.hackthebox.com/profile/019f9f1b-856f-7109-b033-207c9fd85633?utm_medium=copy_url)**
 - 📡 **SDR and Satellite Tracking:** Capturing and decoding live Meteor weather satellite signals using the RTL-SDR with a V dipole antenna setup. 
 
